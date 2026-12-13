@@ -1,0 +1,4 @@
+/target/
+*.exe
+/poses.json
+/report.json
